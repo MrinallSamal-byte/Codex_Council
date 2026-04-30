@@ -14,3 +14,4 @@
 - 2026-06-05: Took a moment to plan the next small improvement instead of rushing in.
 - 2026-06-17: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
 - 2026-12-31: did a quick sanity pass over the project layout.
+- 2026-04-30: Jotted down one edge case worth checking when there is time.
