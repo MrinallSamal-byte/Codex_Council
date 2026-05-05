@@ -2,3 +2,4 @@
 
 - 2026-04-06: Checked for leftover placeholders in the notes and flagged two for later.
 - 2026-04-28: Jotted down two follow-up questions about the current structure.
+- 2026-05-05: Checked that the instructions still line up with the current files.
