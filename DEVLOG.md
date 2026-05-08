@@ -4,3 +4,4 @@
 - 2026-04-28: Jotted down two follow-up questions about the current structure.
 - 2026-05-05: Checked that the instructions still line up with the current files.
 - 2026-05-06: Revisited an old note and confirmed it is still relevant.
+- 2026-05-08: Added a reminder to test the happy path again after the next change.
