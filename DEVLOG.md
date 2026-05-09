@@ -5,3 +5,4 @@
 - 2026-05-05: Checked that the instructions still line up with the current files.
 - 2026-05-06: Revisited an old note and confirmed it is still relevant.
 - 2026-05-08: Added a reminder to test the happy path again after the next change.
+- 2026-05-09: Left a reminder to expand the examples section when there is a quiet moment.
