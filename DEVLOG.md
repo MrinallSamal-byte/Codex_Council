@@ -7,3 +7,4 @@
 - 2026-05-08: Added a reminder to test the happy path again after the next change.
 - 2026-05-09: Left a reminder to expand the examples section when there is a quiet moment.
 - 2026-05-13: Reviewed the folder tree and confirmed the notes match what is actually there.
+- 2026-05-18: Drafted a few bullet points to expand into proper docs later.
