@@ -9,3 +9,4 @@
 - 2026-05-13: Reviewed the folder tree and confirmed the notes match what is actually there.
 - 2026-05-18: Drafted a few bullet points to expand into proper docs later.
 - 2026-05-20: Re-read the README to refresh context; the setup flow still makes sense.
+- 2026-05-23: Spent a few minutes thinking about how to make the docs easier to skim.
