@@ -12,3 +12,4 @@
 - 2026-05-23: Spent a few minutes thinking about how to make the docs easier to skim.
 - 2026-05-26: Took a quick look at recent activity to decide what to do next.
 - 2026-06-05: Took a moment to plan the next small improvement instead of rushing in.
+- 2026-06-17: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
