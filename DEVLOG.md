@@ -16,3 +16,4 @@
 - 2026-12-31: did a quick sanity pass over the project layout.
 - 2026-04-30: Jotted down one edge case worth checking when there is time.
 - 2026-06-22: Read through the setup section once more and noted one sentence to simplify.
+- 2026-08-01: Flagged a duplicate sentence in the docs for a future tidy-up.
