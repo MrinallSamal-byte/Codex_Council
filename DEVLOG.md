@@ -13,3 +13,4 @@
 - 2026-05-26: Took a quick look at recent activity to decide what to do next.
 - 2026-06-05: Took a moment to plan the next small improvement instead of rushing in.
 - 2026-06-17: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
+- 2026-12-31: did a quick sanity pass over the project layout.
